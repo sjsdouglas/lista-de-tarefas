@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--    FOLHA DE ESTILO  -->
+    <link rel="stylesheet" href="style.css">
+    <title>Lista de Tarefas</title>
+</head>
+<body>
+    <header>
+        <input class="titulo" type="text" title="Título" placeholder="lista...">
+        <button class="tema" id="botaoTema" type="button" title="Ativar modo escuro">🌑</button>
+    </header>
+    <main>
+        <div class="lista">
+            <ul>
+                <li>
+                    <p id="pItem0">1. Item da lista...</p><span class="remover" title="Remover item">❌</span>
+                </li>
+            </ul>
+        </div>
+        <div class="acao">
+            <input id="inputItem" type="text" title="Digite aqui para adicionar um item" autocomplete="false" placeholder="Digite aqui..." autofocus>
+            <button id="botaoAddItem" type="button">➕</button>
+        </div>
+    </main>
+    <footer>
+        <small>por <a href="https://github.com/sjsdouglas" target="_blank" rel="noopener noreferrer">/sjsdouglas</a></small>
+    </footer>
+    <!--    SCRIPT  -->
+    <script src="script.js"></script>
+</body>
+</html>
