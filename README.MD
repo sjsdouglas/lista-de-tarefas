@@ -8,9 +8,9 @@ Este aplicativo tem a opção de escolher o tema, claro ou escuro. Implementaç�
 
 Foram necessários três tipos de arquivos diferentes `html`, `css` e `js`.
 
-1 [HTML](#indexhtml)
-2 [CSS](#stylecss)
-3 [JavaScript](#scriptjs)
+1. [HTML](#indexhtml)
+2. [CSS](#stylecss)
+3. [JavaScript](#scriptjs)
 
 ## index.html  
 
@@ -94,8 +94,8 @@ script.js
 `27`: Se trata de ações diretas à lista, como __riscar e remover__ um item.
 
 1. Verifica onde foi acionado, há duas possibilidades
-    1.1 Item acionado, é feita uma linha atraves do item e fica visível um __X__ para que seja possível o remover.
-    1.2 X acionado, o item é removido
+    1. Item acionado, é feita uma linha atraves do item e fica visível um __X__ para que seja possível o remover.
+    2. X acionado, o item é removido
 
 `53`: Resumidamente se trata de um evento relacionado a adição de um item utilizando a tecla __Enter__
 
